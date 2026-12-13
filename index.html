@@ -21,71 +21,85 @@
   body{ margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
     padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
   header{ background:linear-gradient(135deg,var(--purple-dark),var(--purple) 55%,var(--pink)); color:#fff;
-    padding:18px 20px calc(18px + env(safe-area-inset-top,0px)); position:sticky; top:0; z-index:5; }
-  header .row{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
-  header .left{display:flex; align-items:center; gap:12px;}
-  header h1{font-size:1.15rem; margin:0; font-weight:700;}
-  header p{margin:2px 0 0; font-size:.78rem; opacity:.85;}
-  .who{font-size:.78rem; text-align:right;}
-  .who b{display:block; font-size:.85rem;}
-  .logoutBtn{margin-top:4px; background:rgba(255,255,255,.15); border:1.5px solid rgba(255,255,255,.5); color:#fff; padding:5px 12px; border-radius:8px; font-size:.75rem; cursor:pointer; font-weight:600;}
-  .states{display:flex; gap:8px; overflow-x:auto; padding:14px 0 4px; -webkit-overflow-scrolling:touch;}
-  .state-btn{ flex:0 0 auto; padding:9px 16px; border-radius:999px; border:1.5px solid rgba(255,255,255,.5);
-    background:rgba(255,255,255,.12); color:#fff; font-weight:600; font-size:.85rem; cursor:pointer; }
+    padding:16px 16px calc(16px + env(safe-area-inset-top,0px)); position:sticky; top:0; z-index:5; }
+  header .row{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;}
+  header h1{font-size:1.05rem; margin:0; font-weight:700;}
+  header p{margin:2px 0 0; font-size:.75rem; opacity:.85;}
+  .who{font-size:.76rem; text-align:right;}
+  .who b{display:block; font-size:.82rem;}
+  .logoutBtn{margin-top:4px; background:rgba(255,255,255,.15); border:1.5px solid rgba(255,255,255,.5); color:#fff; padding:5px 12px; border-radius:8px; font-size:.74rem; cursor:pointer; font-weight:600;}
+  .states{display:flex; gap:8px; overflow-x:auto; padding:12px 0 4px; -webkit-overflow-scrolling:touch;}
+  .state-btn{ flex:0 0 auto; padding:8px 14px; border-radius:999px; border:1.5px solid rgba(255,255,255,.5);
+    background:rgba(255,255,255,.12); color:#fff; font-weight:600; font-size:.82rem; cursor:pointer; }
   .state-btn.active{background:#fff; border-color:#fff; color:var(--purple-dark);}
-  .navtabs{display:flex; gap:8px; padding:6px 0 0; flex-wrap:wrap;}
-  .navtabs button{background:none; border:none; color:rgba(255,255,255,.75); font-weight:600; font-size:.8rem; padding:6px 4px; cursor:pointer; border-bottom:2px solid transparent;}
+  .navtabs{display:flex; gap:6px; padding:6px 0 0; flex-wrap:wrap;}
+  .navtabs button{background:none; border:none; color:rgba(255,255,255,.75); font-weight:600; font-size:.78rem; padding:6px 4px; cursor:pointer; border-bottom:2px solid transparent;}
   .navtabs button.active{color:#fff; border-bottom-color:#fff;}
-  .wrap{max-width:1100px; margin:0 auto; padding:18px 16px 40px;}
+  .wrap{max-width:1100px; margin:0 auto; padding:16px 14px 40px;}
   .toolbar{display:flex; justify-content:flex-end; gap:8px; margin:12px 0 4px; flex-wrap:wrap;}
   .btn{ padding:8px 14px; border-radius:10px; border:1.5px solid var(--border); background:var(--surface); color:var(--text); font-weight:600; font-size:.8rem; cursor:pointer; }
   .btn.primary{background:var(--pink); border-color:var(--pink); color:#fff;}
   .btn.danger{background:var(--bad); border-color:var(--bad); color:#fff;}
-  .summary{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:14px 0 20px;}
+  .summary{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:14px 0 20px;}
   .card{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px;}
-  .card .label{font-size:.72rem; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.02em;}
-  .card .value{font-size:1.3rem; font-weight:700; margin-top:4px;}
+  .card .label{font-size:.7rem; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.02em;}
+  .card .value{font-size:1.25rem; font-weight:700; margin-top:4px; word-break:break-word;}
   .card.balance .value{color:var(--good);}
   .card.exp .value{color:var(--bad);}
   .card.grand{border:2px solid var(--pink); background:linear-gradient(135deg,rgba(230,25,138,.08),rgba(91,26,138,.08));}
-  section h2{font-size:.95rem; margin:22px 0 10px; color:var(--purple); }
+  section h2{font-size:.92rem; margin:22px 0 10px; color:var(--purple); }
   @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) section h2{color:var(--pink-light);} }
   :root[data-theme="dark"] section h2{color:var(--pink-light);}
   .table-wrap{overflow-x:auto; border:1px solid var(--border); border-radius:14px; background:var(--surface);}
-  table{width:100%; border-collapse:collapse; min-width:560px; font-size:.82rem;}
+  table{width:100%; border-collapse:collapse; min-width:520px; font-size:.82rem;}
   th,td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--border); white-space:nowrap;}
-  th{color:var(--muted); font-size:.72rem; text-transform:uppercase; letter-spacing:.02em;}
+  th{color:var(--muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.02em;}
   tr:last-child td{border-bottom:none;}
   .pill{display:inline-block; padding:2px 9px; border-radius:999px; font-size:.72rem; font-weight:600;}
   .pill.ok{background:#e4f8ee; color:var(--good);}
   .pill.low{background:#fdeceb; color:var(--bad);}
   @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pill.ok{background:#113524;} :root:not([data-theme="light"]) .pill.low{background:#3a1416;} }
   :root[data-theme="dark"] .pill.ok{background:#113524;} :root[data-theme="dark"] .pill.low{background:#3a1416;}
-  .note{font-size:.75rem; color:var(--muted); margin-top:16px; line-height:1.5;}
+  .note{font-size:.74rem; color:var(--muted); margin-top:16px; line-height:1.5;}
   .toast{position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px); opacity:0;
     background:var(--purple-dark); color:#fff; padding:10px 18px; border-radius:999px; font-size:.82rem;
     transition:opacity .2s, transform .2s; pointer-events:none; z-index:50; max-width:90vw; text-align:center;}
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
-  .loginWrap{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+  .loginWrap{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px;
     background:linear-gradient(135deg,var(--purple-dark),var(--purple) 55%,var(--pink));}
-  .loginCard{background:var(--surface); border-radius:18px; padding:28px 26px; width:100%; max-width:380px; box-shadow:0 20px 50px rgba(0,0,0,.3);}
-  .loginCard img{height:54px; display:block; margin:0 auto 10px;}
+  .loginCard{background:var(--surface); border-radius:18px; padding:26px 22px; width:100%; max-width:380px; box-shadow:0 20px 50px rgba(0,0,0,.3);}
   .loginCard h2{text-align:center; margin:0 0 4px; font-size:1.1rem; color:var(--text);}
   .loginCard p.sub{text-align:center; margin:0 0 18px; font-size:.8rem; color:var(--muted);}
   .roleTabs{display:flex; border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-bottom:16px;}
-  .roleTabs button{flex:1; padding:9px; border:none; background:var(--surface); color:var(--text); font-weight:600; font-size:.82rem; cursor:pointer;}
+  .roleTabs button{flex:1; padding:9px; border:none; background:var(--surface); color:var(--text); font-weight:600; font-size:.8rem; cursor:pointer;}
   .roleTabs button.active{background:var(--pink); color:#fff;}
   .field{margin-bottom:12px;}
   .field label{display:block; font-size:.76rem; font-weight:600; color:var(--muted); margin-bottom:4px;}
-  .field input, .field select, .field textarea{width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--border); background:var(--bg); color:var(--text); font-size:.9rem; font-family:inherit;}
+  .field input, .field select{width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--border); background:var(--bg); color:var(--text); font-size:.9rem; font-family:inherit;}
   .loginErr{color:var(--bad); font-size:.78rem; margin-bottom:10px; min-height:1em;}
   .loginBtn{width:100%; padding:11px; border:none; border-radius:10px; background:var(--pink); color:#fff; font-weight:700; font-size:.9rem; cursor:pointer;}
   .hint{margin-top:16px; font-size:.72rem; color:var(--muted); background:var(--bg); border-radius:10px; padding:10px; line-height:1.5;}
   .acctRow{display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
-  .formGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-bottom:12px;}
+  .formGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-bottom:12px;}
+  .formGrid input, .formGrid select{width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--border); background:var(--bg); color:var(--text); font-size:.88rem; font-family:inherit;}
   .entryCard{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:18px;}
   .entryCard h3{margin:0 0 12px; font-size:.9rem;}
+  .entryCard input.full{width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--border); background:var(--bg); color:var(--text); margin:10px 0; font-family:inherit;}
   .loadingNote{padding:30px; text-align:center; color:var(--muted); font-size:.85rem;}
+
+  /* ---- mobile: turn tables into stacked cards instead of side-scrolling ---- */
+  @media (max-width: 680px){
+    .table-wrap{ border:none; background:none; }
+    table{ min-width:0; }
+    thead{ display:none; }
+    table, tbody, tr, td{ display:block; width:100%; }
+    tr{ margin-bottom:10px; border:1px solid var(--border); border-radius:12px; background:var(--surface); overflow:hidden; }
+    td{ display:flex; justify-content:space-between; align-items:center; gap:10px; padding:9px 12px;
+        border-bottom:1px solid var(--border); white-space:normal; text-align:right; }
+    tr td:last-child{ border-bottom:none; }
+    td::before{ content: attr(data-label); font-weight:600; color:var(--muted); text-align:left; font-size:.7rem;
+        text-transform:uppercase; letter-spacing:.02em; flex:0 0 auto; }
+  }
 </style>
 </head>
 <body>
@@ -109,11 +123,9 @@
 <div id="app" style="display:none;">
 <header>
   <div class="row">
-    <div class="left">
-      <div>
-        <h1>Jakada Express — HQ Dashboard</h1>
-        <p id="subtitle">Vendor stock, sales &amp; branch expenses across all states</p>
-      </div>
+    <div>
+      <h1>Jakada Express — HQ Dashboard</h1>
+      <p id="subtitle">Vendor stock, sales &amp; branch expenses across all states</p>
     </div>
     <div class="who">
       <b id="whoName"></b><span id="whoRole"></span>
@@ -137,22 +149,15 @@
     <section id="compareSection" style="display:none;">
       <h2>Branch Comparison</h2>
       <div class="table-wrap"><table>
-        <thead><tr><th>State</th><th>Vendors</th><th>Units Sold</th><th>Revenue</th><th>Expenses</th><th>Available Balance</th></tr></thead>
+        <thead><tr><th>State</th><th>Vendors</th><th>Units Sold</th><th>Revenue</th><th>Expenses</th><th>Balance</th></tr></thead>
         <tbody id="compareBody"></tbody>
       </table></div>
     </section>
     <section>
       <h2>Vendors &amp; Products</h2>
       <div class="table-wrap"><table>
-        <thead><tr><th>State</th><th>Vendor</th><th>Product</th><th>Deposited</th><th>Price/Unit</th><th>Sold</th><th>Remaining</th><th>Revenue</th><th>Status</th></tr></thead>
+        <thead><tr><th>State</th><th>Vendor</th><th>Product</th><th>Deposited</th><th>Sold</th><th>Remaining</th><th>Revenue</th><th>Status</th></tr></thead>
         <tbody id="vendorBody"></tbody>
-      </table></div>
-    </section>
-    <section>
-      <h2>Daily Sales Totals</h2>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Date</th><th>State</th><th>Units Sold</th><th>Amount Sold</th></tr></thead>
-        <tbody id="dailyBody"></tbody>
       </table></div>
     </section>
     <section>
@@ -162,18 +167,21 @@
         <tbody id="expenseBody"></tbody>
       </table></div>
     </section>
-    <p class="note">This data is read live from your Supabase database. The grand total card always reflects every branch, however you're filtering the tables below.</p>
+    <p class="note">This data is read live from your Supabase database. Revenue is the actual amount recorded for each sale — so discounts or price changes are reflected exactly as entered.</p>
   </div>
 
   <div id="pageEntry" style="display:none;">
     <div class="entryCard">
       <h3>Record a Sale</h3>
       <div class="formGrid">
-        <select id="saleVendor"></select>
+        <input id="saleVendor" placeholder="Vendor name">
+        <input id="saleProduct" placeholder="Product">
         <input id="saleQty" type="number" min="1" placeholder="Units sold">
+        <input id="saleAmount" type="number" min="0" placeholder="Amount received (₦)">
         <input id="saleDate" type="date">
       </div>
       <button class="btn primary" id="saleBtn">Save Sale</button>
+      <p class="note" style="margin-top:8px;">Type the vendor and product exactly as they appear in a deposit below, so totals match up. Enter the real amount received — if there was a bulk discount, this is where it shows.</p>
     </div>
     <div class="entryCard">
       <h3>Log an Expense</h3>
@@ -182,7 +190,7 @@
         <input id="expAmount" type="number" min="0" placeholder="Amount (₦)">
         <input id="expDate" type="date">
       </div>
-      <input id="expNote" placeholder="Note (e.g. Dispatch bikes)" style="width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--border); background:var(--bg); color:var(--text); margin:10px 0;">
+      <input id="expNote" class="full" placeholder="Note (e.g. Dispatch bikes)">
       <button class="btn primary" id="expBtn">Save Expense</button>
     </div>
     <div class="entryCard">
@@ -190,7 +198,6 @@
       <div class="formGrid">
         <input id="vVendor" placeholder="Vendor name">
         <input id="vProduct" placeholder="Product">
-        <input id="vPrice" type="number" min="0" placeholder="Price per unit (₦)">
         <input id="vDeposited" type="number" min="0" placeholder="Quantity deposited">
       </div>
       <button class="btn primary" id="vendorBtn">Save Deposit</button>
@@ -212,16 +219,7 @@
     <button class="btn primary" id="createAcctBtn">Create Account</button>
     <h2 style="margin-top:28px;">Sample Data</h2>
     <button class="btn" id="seedBtn">Seed Sample Data into Supabase</button>
-    <p class="note">Account logins still live only in this browser for now (not yet on real Supabase Auth). The business data above — vendors, sales, expenses — is now real and shared from your database.</p>
-  </div>
-
-  <div id="pagePassword" style="display:none; max-width:360px;">
-    <h2>Change My Password</h2>
-    <div class="field"><label>Current Password</label><input id="curPass" type="password"></div>
-    <div class="field"><label>New Password</label><input id="newPass" type="password"></div>
-    <div class="field"><label>Confirm New Password</label><input id="confPass" type="password"></div>
-    <div class="loginErr" id="pwErr"></div>
-    <button class="btn primary" id="changePwBtn">Update Password</button>
+    <p class="note">Account logins still live only in this browser for now. The business data above — vendors, sales, expenses — is real and shared from your database.</p>
   </div>
 
 </div>
@@ -241,51 +239,47 @@ states.forEach(s=>DATA[s]={vendors:[],expenses:[],sales:[]});
 
 const SAMPLE_SEED = {
   Kano: {
-    vendors: [ {vendor:"Vendor A", product:"T-Shirts", price:10000, deposited:20},
-               {vendor:"Vendor A", product:"Shoes", price:40000, deposited:40},
-               {vendor:"Vendor B", product:"Wristwatches", price:18000, deposited:15} ],
+    vendors: [ {vendor:"Vendor A", product:"T-Shirts", deposited:20},
+               {vendor:"Vendor A", product:"Shoes", deposited:40},
+               {vendor:"Vendor B", product:"Wristwatches", deposited:15} ],
     expenses: [ {date:"2026-12-01", category:"Fuel", note:"Dispatch bikes", amount:35000},
                 {date:"2026-12-04", category:"Utility", note:"Branch electricity", amount:22000},
                 {date:"2026-12-09", category:"Water", note:"Branch water supply", amount:6000} ],
-    sales: [ {date:"2026-12-08", vendor:"Vendor A", product:"T-Shirts", qty:5},
-             {date:"2026-12-09", vendor:"Vendor A", product:"T-Shirts", qty:4},
-             {date:"2026-12-09", vendor:"Vendor B", product:"Wristwatches", qty:3},
-             {date:"2026-12-11", vendor:"Vendor A", product:"Shoes", qty:6},
-             {date:"2026-12-12", vendor:"Vendor A", product:"Shoes", qty:5} ]
+    sales: [ {date:"2026-12-08", vendor:"Vendor A", product:"T-Shirts", qty:5, amount:50000},
+             {date:"2026-12-09", vendor:"Vendor A", product:"T-Shirts", qty:4, amount:40000},
+             {date:"2026-12-09", vendor:"Vendor B", product:"Wristwatches", qty:3, amount:54000},
+             {date:"2026-12-11", vendor:"Vendor A", product:"Shoes", qty:6, amount:240000},
+             {date:"2026-12-12", vendor:"Vendor A", product:"Shoes", qty:5, amount:200000} ]
   },
   Gombe: {
-    vendors: [ {vendor:"Vendor C", product:"Bags", price:12000, deposited:30},
-               {vendor:"Vendor D", product:"T-Shirts", price:9000, deposited:25} ],
+    vendors: [ {vendor:"Vendor C", product:"Bags", deposited:30}, {vendor:"Vendor D", product:"T-Shirts", deposited:25} ],
     expenses: [ {date:"2026-12-02", category:"Fuel", note:"Dispatch bikes", amount:28000},
                 {date:"2026-12-07", category:"Utility", note:"Branch electricity", amount:15000} ],
-    sales: [ {date:"2026-12-09", vendor:"Vendor C", product:"Bags", qty:8},
-             {date:"2026-12-10", vendor:"Vendor D", product:"T-Shirts", qty:12},
-             {date:"2026-12-12", vendor:"Vendor C", product:"Bags", qty:10} ]
+    sales: [ {date:"2026-12-09", vendor:"Vendor C", product:"Bags", qty:8, amount:96000},
+             {date:"2026-12-10", vendor:"Vendor D", product:"T-Shirts", qty:12, amount:108000},
+             {date:"2026-12-12", vendor:"Vendor C", product:"Bags", qty:10, amount:120000} ]
   },
   Bauchi: {
-    vendors: [ {vendor:"Vendor E", product:"Shoes", price:38000, deposited:35},
-               {vendor:"Vendor F", product:"Caps", price:4000, deposited:50} ],
+    vendors: [ {vendor:"Vendor E", product:"Shoes", deposited:35}, {vendor:"Vendor F", product:"Caps", deposited:50} ],
     expenses: [ {date:"2026-12-03", category:"Fuel", note:"Dispatch bikes", amount:31000},
                 {date:"2026-12-10", category:"Water", note:"Branch water supply", amount:5500} ],
-    sales: [ {date:"2026-12-07", vendor:"Vendor F", product:"Caps", qty:20},
-             {date:"2026-12-11", vendor:"Vendor E", product:"Shoes", qty:7},
-             {date:"2026-12-12", vendor:"Vendor F", product:"Caps", qty:21} ]
+    sales: [ {date:"2026-12-07", vendor:"Vendor F", product:"Caps", qty:20, amount:80000},
+             {date:"2026-12-11", vendor:"Vendor E", product:"Shoes", qty:7, amount:266000},
+             {date:"2026-12-12", vendor:"Vendor F", product:"Caps", qty:21, amount:84000} ]
   },
   Adamawa: {
-    vendors: [ {vendor:"Vendor G", product:"T-Shirts", price:10000, deposited:18},
-               {vendor:"Vendor H", product:"Bags", price:13000, deposited:22} ],
+    vendors: [ {vendor:"Vendor G", product:"T-Shirts", deposited:18}, {vendor:"Vendor H", product:"Bags", deposited:22} ],
     expenses: [ {date:"2026-12-05", category:"Utility", note:"Branch electricity", amount:19000} ],
-    sales: [ {date:"2026-12-10", vendor:"Vendor G", product:"T-Shirts", qty:6},
-             {date:"2026-12-12", vendor:"Vendor H", product:"Bags", qty:10} ]
+    sales: [ {date:"2026-12-10", vendor:"Vendor G", product:"T-Shirts", qty:6, amount:60000},
+             {date:"2026-12-12", vendor:"Vendor H", product:"Bags", qty:10, amount:130000} ]
   },
   Plateau: {
-    vendors: [ {vendor:"Vendor I", product:"Shoes", price:42000, deposited:28},
-               {vendor:"Vendor J", product:"Wristwatches", price:20000, deposited:12} ],
+    vendors: [ {vendor:"Vendor I", product:"Shoes", deposited:28}, {vendor:"Vendor J", product:"Wristwatches", deposited:12} ],
     expenses: [ {date:"2026-12-06", category:"Fuel", note:"Dispatch bikes", amount:26000},
                 {date:"2026-12-11", category:"Water", note:"Branch water supply", amount:4800} ],
-    sales: [ {date:"2026-12-09", vendor:"Vendor I", product:"Shoes", qty:9},
-             {date:"2026-12-11", vendor:"Vendor I", product:"Shoes", qty:10},
-             {date:"2026-12-12", vendor:"Vendor J", product:"Wristwatches", qty:4} ]
+    sales: [ {date:"2026-12-09", vendor:"Vendor I", product:"Shoes", qty:9, amount:378000},
+             {date:"2026-12-11", vendor:"Vendor I", product:"Shoes", qty:10, amount:420000},
+             {date:"2026-12-12", vendor:"Vendor J", product:"Wristwatches", qty:4, amount:80000} ]
   }
 };
 
@@ -352,9 +346,7 @@ async function fetchTable(table){
 }
 async function insertRow(table, obj){
   const res = await fetch(`${SUPABASE_URL}/${table}`, {
-    method:"POST",
-    headers:{ ...SB_HEADERS, "Content-Type":"application/json", "Prefer":"return=minimal" },
-    body: JSON.stringify(obj)
+    method:"POST", headers:{ ...SB_HEADERS, "Content-Type":"application/json", "Prefer":"return=minimal" }, body: JSON.stringify(obj)
   });
   if(!res.ok) throw new Error(await res.text());
 }
@@ -364,10 +356,14 @@ async function loadAllData(){
   try{
     const [vendorsRaw, salesRaw, expensesRaw] = await Promise.all([fetchTable("vendors"), fetchTable("sales"), fetchTable("expenses")]);
     states.forEach(s=>DATA[s]={vendors:[],expenses:[],sales:[]});
-    vendorsRaw.forEach(v=>{ if(DATA[v.state]) DATA[v.state].vendors.push({id:v.id, vendor:v.vendor_name, product:v.product, price:Number(v.price_per_unit), deposited:Number(v.deposited), sold:0}); });
-    salesRaw.forEach(sa=>{ if(DATA[sa.state]) DATA[sa.state].sales.push({date:sa.sale_date, vendor:sa.vendor_name, product:sa.product, qty:Number(sa.qty)}); });
+    vendorsRaw.forEach(v=>{ if(DATA[v.state]) DATA[v.state].vendors.push({id:v.id, vendor:v.vendor_name, product:v.product, deposited:Number(v.deposited), sold:0, revenue:0}); });
+    salesRaw.forEach(sa=>{ if(DATA[sa.state]) DATA[sa.state].sales.push({date:sa.sale_date, vendor:sa.vendor_name, product:sa.product, qty:Number(sa.qty), amount:Number(sa.amount||0)}); });
     expensesRaw.forEach(e=>{ if(DATA[e.state]) DATA[e.state].expenses.push({date:e.expense_date, category:e.category, note:e.note||"", amount:Number(e.amount)}); });
-    states.forEach(s=>{ DATA[s].vendors.forEach(v=>{ v.sold = DATA[s].sales.filter(sa=>sa.vendor===v.vendor && sa.product===v.product).reduce((a,sa)=>a+sa.qty,0); }); });
+    states.forEach(s=>{ DATA[s].vendors.forEach(v=>{
+      const matching = DATA[s].sales.filter(sa=>sa.vendor===v.vendor && sa.product===v.product);
+      v.sold = matching.reduce((a,sa)=>a+sa.qty,0);
+      v.revenue = matching.reduce((a,sa)=>a+sa.amount,0);
+    }); });
   }catch(err){
     showToast("Couldn't reach Supabase — check the URL/key and that the demo-access SQL has been run.");
   }
@@ -393,8 +389,8 @@ async function startApp(){
 function renderNav(){
   const nav = document.getElementById("navTabs");
   const tabs = session.role==="hq"
-    ? [["dashboard","Dashboard"],["accounts","Manage Branch Accounts"],["password","My Password"]]
-    : [["dashboard","Dashboard"],["entry","Daily Entry"],["password","My Password"]];
+    ? [["dashboard","Dashboard"],["accounts","Manage Branch Accounts"]]
+    : [["dashboard","Dashboard"],["entry","Daily Entry"]];
   nav.innerHTML = tabs.map(([k,label])=>`<button data-p="${k}" class="${page===k?"active":""}">${label}</button>`).join("");
   nav.querySelectorAll("button").forEach(b=>{
     b.onclick = ()=>{ page = b.dataset.p; renderNav(); showPage();
@@ -408,19 +404,17 @@ function showPage(){
   document.getElementById("pageDashboard").style.display = page==="dashboard"?"":"none";
   document.getElementById("pageEntry").style.display = page==="entry"?"":"none";
   document.getElementById("pageAccounts").style.display = page==="accounts"?"":"none";
-  document.getElementById("pagePassword").style.display = page==="password"?"":"none";
   document.getElementById("stateBar").style.display = page==="dashboard"?"":"none";
 }
 
-function priceOf(state, vendor, product){ const v = DATA[state].vendors.find(x=>x.vendor===vendor && x.product===product); return v ? v.price : 0; }
 function branchTotals(stateName){
   const d = DATA[stateName];
   const vendorsN = new Set(d.vendors.map(v=>v.vendor)).size;
   const unitsSold = d.vendors.reduce((a,v)=>a+v.sold,0);
-  const revenue = d.vendors.reduce((a,v)=>a+v.sold*v.price,0);
+  const unitsRemaining = d.vendors.reduce((a,v)=>a+(v.deposited-v.sold),0);
+  const revenue = d.vendors.reduce((a,v)=>a+v.revenue,0);
   const expenses = d.expenses.reduce((a,e)=>a+e.amount,0);
-  const stockValue = d.vendors.reduce((a,v)=>a+(v.deposited-v.sold)*v.price,0);
-  return {vendorsN, unitsSold, revenue, expenses, stockValue, balance: revenue-expenses};
+  return {vendorsN, unitsSold, unitsRemaining, revenue, expenses, balance: revenue-expenses};
 }
 function grandExpenses(){ return states.reduce((a,s)=>a+branchTotals(s).expenses,0); }
 function statesToShow(){ if(session.role==="branch") return [session.state]; return currentState === "ALL" ? states : [currentState]; }
@@ -434,9 +428,9 @@ function render(){
   document.getElementById("subtitle").textContent = currentState==="ALL" ? "Overview across all 5 branches" : `Branch view — ${currentState} State`;
 
   const list = statesToShow();
-  let vendorsN=0, unitsSold=0, revenue=0, expenses=0, stockValue=0;
+  let vendorsN=0, unitsSold=0, unitsRemaining=0, revenue=0, expenses=0;
   const compareRows = [];
-  list.forEach(s=>{ const t = branchTotals(s); vendorsN+=t.vendorsN; unitsSold+=t.unitsSold; revenue+=t.revenue; expenses+=t.expenses; stockValue+=t.stockValue; compareRows.push({state:s, ...t}); });
+  list.forEach(s=>{ const t = branchTotals(s); vendorsN+=t.vendorsN; unitsSold+=t.unitsSold; unitsRemaining+=t.unitsRemaining; revenue+=t.revenue; expenses+=t.expenses; compareRows.push({state:s, ...t}); });
 
   const grandCard = session.role==="hq" ? `<div class="card grand"><div class="label">Grand Total Spent — All Branches</div><div class="value">${naira(grandExpenses())}</div></div>` : "";
   document.getElementById("summary").innerHTML = `
@@ -444,44 +438,46 @@ function render(){
     <div class="card"><div class="label">${currentState==="ALL"?"Total Vendors":"Vendors"}</div><div class="value">${vendorsN}</div></div>
     <div class="card"><div class="label">Units Sold</div><div class="value">${unitsSold}</div></div>
     <div class="card"><div class="label">Revenue</div><div class="value">${naira(revenue)}</div></div>
-    <div class="card"><div class="label">Stock Remaining (Value)</div><div class="value">${naira(stockValue)}</div></div>
+    <div class="card"><div class="label">Units Remaining</div><div class="value">${unitsRemaining}</div></div>
     <div class="card exp"><div class="label">Expenses (this view)</div><div class="value">${naira(expenses)}</div></div>
     <div class="card balance"><div class="label">Available Balance</div><div class="value">${naira(revenue-expenses)}</div></div>`;
 
   document.getElementById("compareSection").style.display = currentState==="ALL" ? "" : "none";
-  document.getElementById("compareBody").innerHTML = compareRows.map(r=>`<tr><td>${r.state}</td><td>${r.vendorsN}</td><td>${r.unitsSold}</td><td>${naira(r.revenue)}</td><td>${naira(r.expenses)}</td><td>${naira(r.balance)}</td></tr>`).join("");
+  document.getElementById("compareBody").innerHTML = compareRows.map(r=>`<tr>
+    <td data-label="State">${r.state}</td><td data-label="Vendors">${r.vendorsN}</td><td data-label="Units Sold">${r.unitsSold}</td>
+    <td data-label="Revenue">${naira(r.revenue)}</td><td data-label="Expenses">${naira(r.expenses)}</td><td data-label="Balance">${naira(r.balance)}</td></tr>`).join("");
+
   document.getElementById("vendorBody").innerHTML = list.flatMap(s=>DATA[s].vendors.map(v=>{
-    const remaining = v.deposited - v.sold, rev = v.sold*v.price, low = remaining <= v.deposited*0.2;
-    return `<tr><td>${s}</td><td>${v.vendor}</td><td>${v.product}</td><td>${v.deposited}</td><td>${naira(v.price)}</td><td>${v.sold}</td><td>${remaining}</td><td>${naira(rev)}</td><td><span class="pill ${low?"low":"ok"}">${low?"Low stock":"In stock"}</span></td></tr>`;
+    const remaining = v.deposited - v.sold, low = remaining <= v.deposited*0.2;
+    return `<tr>
+      <td data-label="State">${s}</td><td data-label="Vendor">${v.vendor}</td><td data-label="Product">${v.product}</td>
+      <td data-label="Deposited">${v.deposited}</td><td data-label="Sold">${v.sold}</td><td data-label="Remaining">${remaining}</td>
+      <td data-label="Revenue">${naira(v.revenue)}</td>
+      <td data-label="Status"><span class="pill ${low?"low":"ok"}">${low?"Low stock":"In stock"}</span></td></tr>`;
   })).join("");
 
-  const dailyMap = {};
-  list.forEach(s=>{ DATA[s].sales.forEach(sale=>{ const amt = sale.qty * priceOf(s, sale.vendor, sale.product); const key = sale.date+"|"+s;
-    if(!dailyMap[key]) dailyMap[key] = {date:sale.date, state:s, qty:0, amount:0}; dailyMap[key].qty += sale.qty; dailyMap[key].amount += amt; }); });
-  const dailyRows = Object.values(dailyMap).sort((a,b)=> a.date<b.date?1:-1);
-  document.getElementById("dailyBody").innerHTML = dailyRows.map(r=>`<tr><td>${r.date}</td><td>${r.state}</td><td>${r.qty}</td><td>${naira(r.amount)}</td></tr>`).join("");
-  document.getElementById("expenseBody").innerHTML = list.flatMap(s=>DATA[s].expenses.map(e=>`<tr><td>${e.date}</td><td>${s}</td><td>${e.category}</td><td>${e.note}</td><td>${naira(e.amount)}</td></tr>`)).join("");
+  document.getElementById("expenseBody").innerHTML = list.flatMap(s=>DATA[s].expenses.map(e=>`<tr>
+    <td data-label="Date">${e.date}</td><td data-label="State">${s}</td><td data-label="Category">${e.category}</td>
+    <td data-label="Note">${e.note}</td><td data-label="Amount">${naira(e.amount)}</td></tr>`)).join("");
 }
 
 /* ---------- branch daily entry ---------- */
 function renderEntryOptions(){
-  const s = session.state;
-  const opts = DATA[s].vendors.map(v=>`<option value="${v.vendor}|||${v.product}">${v.vendor} — ${v.product}</option>`).join("");
-  document.getElementById("saleVendor").innerHTML = opts || `<option value="">No vendors yet — add one below first</option>`;
   const today = new Date().toISOString().slice(0,10);
   document.getElementById("saleDate").value = today;
   document.getElementById("expDate").value = today;
 }
 document.getElementById("saleBtn").onclick = async ()=>{
-  const val = document.getElementById("saleVendor").value;
-  if(!val){ showToast("Add a vendor deposit first."); return; }
-  const [vendor, product] = val.split("|||");
+  const vendor = document.getElementById("saleVendor").value.trim();
+  const product = document.getElementById("saleProduct").value.trim();
   const qty = Number(document.getElementById("saleQty").value);
+  const amount = Number(document.getElementById("saleAmount").value);
   const date = document.getElementById("saleDate").value;
-  if(!qty || qty<=0 || !date){ showToast("Enter a valid quantity and date."); return; }
+  if(!vendor || !product || !qty || qty<=0 || !amount || amount<0 || !date){ showToast("Fill in vendor, product, quantity, amount and date."); return; }
   try{
-    await insertRow("sales", {state:session.state, vendor_name:vendor, product, qty, sale_date:date});
-    document.getElementById("saleQty").value = "";
+    await insertRow("sales", {state:session.state, vendor_name:vendor, product, qty, amount, sale_date:date});
+    document.getElementById("saleVendor").value=""; document.getElementById("saleProduct").value="";
+    document.getElementById("saleQty").value=""; document.getElementById("saleAmount").value="";
     showToast("Sale recorded.");
     await loadAllData();
   }catch(e){ showToast("Couldn't save the sale."); }
@@ -502,23 +498,21 @@ document.getElementById("expBtn").onclick = async ()=>{
 document.getElementById("vendorBtn").onclick = async ()=>{
   const vendor_name = document.getElementById("vVendor").value.trim();
   const product = document.getElementById("vProduct").value.trim();
-  const price = Number(document.getElementById("vPrice").value);
   const deposited = Number(document.getElementById("vDeposited").value);
-  if(!vendor_name || !product || !price || !deposited){ showToast("Fill in all vendor deposit fields."); return; }
+  if(!vendor_name || !product || !deposited || deposited<=0){ showToast("Fill in vendor name, product and quantity deposited."); return; }
   try{
-    await insertRow("vendors", {state:session.state, vendor_name, product, price_per_unit:price, deposited});
-    document.getElementById("vVendor").value=""; document.getElementById("vProduct").value=""; document.getElementById("vPrice").value=""; document.getElementById("vDeposited").value="";
+    await insertRow("vendors", {state:session.state, vendor_name, product, deposited});
+    document.getElementById("vVendor").value=""; document.getElementById("vProduct").value=""; document.getElementById("vDeposited").value="";
     showToast("Vendor deposit saved.");
     await loadAllData();
-    renderEntryOptions();
   }catch(e){ showToast("Couldn't save the deposit."); }
 };
 
 /* ---------- accounts management (HQ only, local demo) ---------- */
 function renderAccounts(){
   document.getElementById("acctBody").innerHTML = accounts.branches.map((b,i)=>`
-    <tr><td>${b.state}</td><td>${b.username}</td><td>${b.password}</td>
-    <td class="acctRow"><button class="btn" data-i="${i}" data-act="reset">Reset Password</button><button class="btn danger" data-i="${i}" data-act="remove">Remove</button></td></tr>`).join("");
+    <tr><td data-label="State">${b.state}</td><td data-label="Username">${b.username}</td><td data-label="Password">${b.password}</td>
+    <td data-label="Action" class="acctRow"><button class="btn" data-i="${i}" data-act="reset">Reset Password</button><button class="btn danger" data-i="${i}" data-act="remove">Remove</button></td></tr>`).join("");
   document.getElementById("acctBody").querySelectorAll("button").forEach(btn=>{
     btn.onclick = ()=>{ const i = +btn.dataset.i;
       if(btn.dataset.act==="reset"){ const np = "Pass"+Math.floor(1000+Math.random()*9000)+"!"; accounts.branches[i].password = np; saveAccounts(accounts); renderAccounts();
@@ -541,26 +535,13 @@ document.getElementById("seedBtn").onclick = async ()=>{
   if(!confirm("This will add the sample dataset to your live Supabase database. Continue?")) return;
   try{
     for(const s of states){
-      for(const v of SAMPLE_SEED[s].vendors) await insertRow("vendors", {state:s, vendor_name:v.vendor, product:v.product, price_per_unit:v.price, deposited:v.deposited});
-      for(const sa of SAMPLE_SEED[s].sales) await insertRow("sales", {state:s, vendor_name:sa.vendor, product:sa.product, qty:sa.qty, sale_date:sa.date});
+      for(const v of SAMPLE_SEED[s].vendors) await insertRow("vendors", {state:s, vendor_name:v.vendor, product:v.product, deposited:v.deposited});
+      for(const sa of SAMPLE_SEED[s].sales) await insertRow("sales", {state:s, vendor_name:sa.vendor, product:sa.product, qty:sa.qty, amount:sa.amount, sale_date:sa.date});
       for(const e of SAMPLE_SEED[s].expenses) await insertRow("expenses", {state:s, category:e.category, note:e.note, amount:e.amount, expense_date:e.date});
     }
     showToast("Sample data seeded.");
     await loadAllData();
-  }catch(e){ showToast("Seeding failed — check Supabase policies/grants."); }
-};
-
-/* ---------- change password (local demo) ---------- */
-document.getElementById("changePwBtn").onclick = ()=>{
-  const cur = document.getElementById("curPass").value, next = document.getElementById("newPass").value, conf = document.getElementById("confPass").value;
-  const err = document.getElementById("pwErr");
-  const store = session.role==="hq" ? accounts.hq : accounts.branches.find(b=>b.username===session.username);
-  if(!store || store.password !== cur){ err.textContent = "Current password is incorrect."; return; }
-  if(!next || next.length < 4){ err.textContent = "New password must be at least 4 characters."; return; }
-  if(next !== conf){ err.textContent = "New password and confirmation don't match."; return; }
-  store.password = next; saveAccounts(accounts); err.textContent = "";
-  document.getElementById("curPass").value=""; document.getElementById("newPass").value=""; document.getElementById("confPass").value="";
-  showToast("Password updated.");
+  }catch(e){ showToast("Seeding failed — check Supabase policies/grants, and that price_per_unit no longer has a NOT NULL constraint."); }
 };
 
 /* ---------- export ---------- */
@@ -570,25 +551,19 @@ function downloadBlob(blob, filename){ const url = URL.createObjectURL(blob); co
 function buildExportData(){
   const list = statesToShow();
   const label = currentState==="ALL" ? "All-States" : currentState;
-  const vendorRows = list.flatMap(s=>DATA[s].vendors.map(v=>({state:s,...v, remaining:v.deposited-v.sold, revenue:v.sold*v.price})));
+  const vendorRows = list.flatMap(s=>DATA[s].vendors.map(v=>({state:s,...v, remaining:v.deposited-v.sold})));
   const expenseRows = list.flatMap(s=>DATA[s].expenses.map(e=>({state:s,...e})));
-  const dailyMap = {};
-  list.forEach(s=>{ DATA[s].sales.forEach(sale=>{ const amt = sale.qty * priceOf(s, sale.vendor, sale.product); const key = sale.date+"|"+s;
-    if(!dailyMap[key]) dailyMap[key] = {date:sale.date, state:s, qty:0, amount:0}; dailyMap[key].qty += sale.qty; dailyMap[key].amount += amt; }); });
-  const dailyRows = Object.values(dailyMap).sort((a,b)=> a.date<b.date?1:-1);
   const totalRevenue = vendorRows.reduce((a,v)=>a+v.revenue,0);
   const totalExpenses = expenseRows.reduce((a,e)=>a+e.amount,0);
-  const totalStock = vendorRows.reduce((a,v)=>a+v.remaining*v.price,0);
-  return {label, vendorRows, expenseRows, dailyRows, totalRevenue, totalExpenses, totalStock};
+  const totalUnitsRemaining = vendorRows.reduce((a,v)=>a+v.remaining,0);
+  return {label, vendorRows, expenseRows, totalRevenue, totalExpenses, totalUnitsRemaining};
 }
 function doExportCsv(){
   const d = buildExportData();
   let csv = "Jakada Express HQ Dashboard - "+d.label+"\n\n";
-  csv += "SUMMARY\nTotal Revenue,"+d.totalRevenue+"\nTotal Expenses,"+d.totalExpenses+"\nStock Remaining Value,"+d.totalStock+"\nAvailable Balance,"+(d.totalRevenue-d.totalExpenses)+"\n\n";
-  csv += "VENDORS\nState,Vendor,Product,Deposited,Price Per Unit,Sold,Remaining,Revenue\n";
-  d.vendorRows.forEach(v=>{ csv += [v.state,v.vendor,v.product,v.deposited,v.price,v.sold,v.remaining,v.revenue].join(",")+"\n"; });
-  csv += "\nDAILY SALES\nDate,State,Units Sold,Amount Sold\n";
-  d.dailyRows.forEach(r=>{ csv += [r.date,r.state,r.qty,r.amount].join(",")+"\n"; });
+  csv += "SUMMARY\nTotal Revenue,"+d.totalRevenue+"\nTotal Expenses,"+d.totalExpenses+"\nUnits Remaining,"+d.totalUnitsRemaining+"\nAvailable Balance,"+(d.totalRevenue-d.totalExpenses)+"\n\n";
+  csv += "VENDORS\nState,Vendor,Product,Deposited,Sold,Remaining,Revenue\n";
+  d.vendorRows.forEach(v=>{ csv += [v.state,v.vendor,v.product,v.deposited,v.sold,v.remaining,v.revenue].join(",")+"\n"; });
   csv += "\nEXPENSES\nDate,State,Category,Note,Amount\n";
   d.expenseRows.forEach(e=>{ csv += [e.date,e.state,e.category,'"'+e.note+'"',e.amount].join(",")+"\n"; });
   downloadBlob(new Blob([csv], {type:"text/csv"}), "jakada-"+d.label.toLowerCase()+"-report.csv");
@@ -604,11 +579,9 @@ function doExportPdf(){
   line("Jakada Express — HQ Dashboard Report", 15, true); line(d.label, 11); y += 2;
   line("Summary", 12, true);
   line("Total Revenue: "+naira(d.totalRevenue)); line("Total Expenses: "+naira(d.totalExpenses));
-  line("Stock Remaining Value: "+naira(d.totalStock)); line("Available Balance: "+naira(d.totalRevenue-d.totalExpenses)); y += 2;
+  line("Units Remaining: "+d.totalUnitsRemaining); line("Available Balance: "+naira(d.totalRevenue-d.totalExpenses)); y += 2;
   line("Vendors & Products", 12, true);
   d.vendorRows.forEach(v=>{ line(`${v.state} — ${v.vendor} — ${v.product}: deposited ${v.deposited}, sold ${v.sold}, remaining ${v.remaining}, revenue ${naira(v.revenue)}`, 10); });
-  y += 2; line("Daily Sales Totals", 12, true);
-  d.dailyRows.forEach(r=>{ line(`${r.date} — ${r.state}: ${r.qty} units, ${naira(r.amount)}`, 10); });
   y += 2; line("Branch Expenses", 12, true);
   d.expenseRows.forEach(e=>{ line(`${e.date} — ${e.state} — ${e.category}: ${e.note} — ${naira(e.amount)}`, 10); });
   doc.save("jakada-"+d.label.toLowerCase()+"-report.pdf");
